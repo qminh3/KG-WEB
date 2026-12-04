@@ -1,0 +1,16 @@
+{
+  "name": "Kiến Gỗ — Quản lý Nhân sự & Kho",
+  "short_name": "Kiến Gỗ",
+  "description": "Hệ thống Chấm công Nhân sự & Quản lý Kho Vật dụng Kiến Gỗ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#267396",
+  "icons": [
+    {
+      "src": "/logo-icon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
