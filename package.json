@@ -9,12 +9,19 @@
     "dev:server": "node --no-warnings --import tsx/esm --watch server/index.ts",
     "dev:client": "vite",
     "build": "vite build",
-    "start": "SET NODE_ENV=production&& node --no-warnings --import tsx/esm server/index.ts"
+    "start": "cross-env NODE_ENV=production node --no-warnings --import tsx/esm server/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
   },
   "dependencies": {
     "cors": "^2.8.5",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10",
     "express": "^4.21.2",
     "lucide-react": "^0.475.0",
+    "pg": "^8.23.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -23,6 +30,7 @@
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.0",
     "@types/node": "^22.13.5",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19.0.10",
     "@types/react-dom": "^19.0.4",
     "@vitejs/plugin-react": "^4.3.4",

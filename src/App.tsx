@@ -216,7 +216,7 @@ export function App() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `KienGo_Backup_${new Date().toISOString().slice(0, 10)}.db`;
+      a.download = `KienGo_Backup_${new Date().toISOString().slice(0, 10)}.json`;
       a.click();
       URL.revokeObjectURL(url);
       setDataMenuOpen(false);
@@ -418,7 +418,7 @@ export function App() {
                   onClick={handleDownloadBackup}
                   className="w-full text-left px-2.5 py-1.5 rounded hover:bg-slate-50 text-xs font-medium text-[#267396] cursor-pointer"
                 >
-                  Tải bản sao lưu (.db)
+                  Tải bản sao lưu (.json)
                 </button>
                 <button
                   onClick={handleResetDemo}
